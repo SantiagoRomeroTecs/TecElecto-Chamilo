@@ -1,0 +1,41 @@
+:root {
+  --platform-logo-height: 1.89rem;
+  --app-topbar-padding-y: 1rem;
+  --app-topbar-content-height: max(var(--platform-logo-height), 2rem);
+  --app-topbar-height: calc(var(--app-topbar-content-height) + (var(--app-topbar-padding-y) * 2) + 1px);
+}
+
+#app {
+  @apply overflow-auto;
+
+  &:has(.p-menubar-mobile.p-menubar-mobile-active) {
+    @apply overflow-hidden;
+  }
+}
+
+.app-main {
+  @apply flex flex-col h-screen transition-[margin-left] duration-150 pb-4 px-4
+    sm:h-auto sm:min-h-dvh
+    md:pb-8 md:px-8;
+  padding-top: calc(var(--app-topbar-height) + 0.5rem);
+
+  &:not(.app-main--no-sidebar) {
+    @apply sm:ml-60;
+  }
+}
+
+body > #sectionMainContent.section-content {
+  padding-top: calc(var(--app-topbar-height) + 1.5rem);
+}
+
+#app.app--sidebar-inactive {
+  @apply overflow-auto;
+
+  .app-main {
+    @apply min-h-dvh h-auto;
+  }
+
+  .app-main:not(.app-main--no-sidebar) {
+    @apply sm:ml-[88px];
+  }
+}

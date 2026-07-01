@@ -1,0 +1,237 @@
+#lp_sidebar {
+  font-size: 0.875rem;
+}
+
+/* -------------------------------------------------------------------------
+ * LP tree (left side)
+ * ---------------------------------------------------------------------- */
+#lp_item_list {
+  margin: 0;
+  padding: 0;
+}
+
+.item_data .button_actions {
+  display: none;
+  margin: 5px 0;
+}
+
+.item_data:hover .button_actions {
+  @apply block;
+  padding-top: 5px;
+}
+
+.nested-sortable:hover .list-group-item .hidden {
+  @apply block;
+}
+
+#lp_item_list .item {
+  border: none;
+}
+
+#lp_item_list .empty {
+  height: 5px;
+}
+
+#lp_item_list .ui-state-highlight {
+  height: 25px;
+  background: #eeeeee;
+  border-radius: 5px;
+  border: 1px dashed #b0b0b0;
+}
+
+.lp_resource {
+  font-size: 14px;
+}
+
+.list-group-item-empty {
+  height: 50px;
+}
+
+/* -------------------------------------------------------------------------
+ * Collapsible panels
+ * ---------------------------------------------------------------------- */
+.display-panel-collapse {
+  @apply block;
+
+  h5 {
+    font-size: 1.25rem;
+    font-weight: 500;
+    margin-bottom: 0;
+  }
+
+  a {
+    text-decoration: none;
+    color: #1f2937;
+  }
+
+  .card-body {
+    padding: 1rem;
+  }
+}
+
+/* -------------------------------------------------------------------------
+ * Right side: resource tabs (icons row + content)
+ * ---------------------------------------------------------------------- */
+
+/* Bar that contains the icons */
+#resource_tab .nav-tabs {
+  @apply flex flex-wrap items-center justify-start rounded-t-lg p-4;
+}
+
+/* Individual tab (icon + label) */
+#resource_tab > .nav-tabs .nav-link {
+  @apply flex justify-center items-center;
+  padding: 0.35rem 0.5rem;
+}
+
+/* Icons inside each tab */
+#resource_tab .nav-tabs .nav-link i {
+  font-size: 64px;
+  color: inherit;
+  transition: inherit;
+  height: auto !important;
+}
+
+/* Hover state for a tab */
+#resource_tab .nav-tabs .nav-link:hover {
+  @apply bg-primary-gradient text-white;
+}
+
+/* Active tab: solid primary background */
+#resource_tab .nav-tabs .nav-link.active {
+  @apply bg-primary text-white;
+}
+
+/* Icons follow the active text color */
+#resource_tab .nav-tabs .nav-link.active i {
+  color: white;
+}
+
+/* Extra spacing for the inner tab contents (documents/videos/…) */
+#resource_tab > .tab-panel {
+  margin-top: 0.5rem;
+}
+
+/* -------------------------------------------------------------------------
+ * Drag handle icon
+ * ---------------------------------------------------------------------- */
+.mdi-cursor-move {
+  cursor: move !important;
+  font-size: 16px;
+  width: 16px;
+  height: 16px;
+}
+
+/* -------------------------------------------------------------------------
+ * LP items list (left column visual tweaks)
+ * ---------------------------------------------------------------------- */
+#lp_item_list {
+  font-family: 'Arial', sans-serif;
+  background-color: #f9f9f9;
+
+  .list-group-item {
+    border: 1px solid #eee;
+    margin-bottom: 5px;
+    padding: 10px;
+    @apply bg-white;
+  }
+
+  .ch-tool-icon {
+    color: #555;
+    margin-right: 10px;
+    cursor: pointer;
+  }
+
+  .button_actions a {
+    margin-right: 5px;
+  }
+
+  .btn-toolbar {
+    margin-top: 5px;
+  }
+}
+
+/* -------------------------------------------------------------------------
+ * Documents hierarchy list (left pane)
+ * ---------------------------------------------------------------------- */
+#doc_list {
+  .list-group-item {
+    padding-left: 10px;
+    @apply block;
+    border: 1px solid #eee;
+  }
+
+  .nested-1 {
+    padding-left: 20px;
+  }
+  .nested-2 {
+    padding-left: 25px;
+  }
+  .nested-3 {
+    padding-left: 30px;
+    border: none;
+  }
+  .nested-4 {
+    padding-left: 35px;
+    border: none;
+  }
+  .nested-5 {
+    padding-left: 40px;
+    border: none;
+  }
+  .nested-6 {
+    padding-left: 45px;
+    border: none;
+  }
+}
+
+/* -------------------------------------------------------------------------
+ * Dropzone (upload box)
+ * ---------------------------------------------------------------------- */
+#dropzone {
+  position: relative;
+  overflow: hidden;
+  direction: ltr;
+  cursor: pointer;
+  text-align: center;
+  color: #333;
+  font-weight: bold;
+  border-radius: 10px;
+  width: auto;
+  margin-left: auto;
+  margin-right: auto;
+  height: auto;
+  line-height: 50px;
+  background-color: rgb(var(--color-primary-base) / 0.06);
+  border: 2px dashed #bbbbbb;
+  font-size: 120%;
+  margin-bottom: 0;
+}
+
+#dropzone.hover {
+  background: rgb(var(--color-primary-base) / 0.18);
+}
+
+#upload_form .fa-plus-square-o,
+#upload_form .fa-minus-square-o {
+  cursor: pointer;
+}
+
+#upload,
+.description-upload {
+  padding-top: 15px;
+}
+
+.description-upload {
+  margin-bottom: 15px;
+}
+.lp-doc-template-panel {
+  min-width: 260px;
+}
+#lp-doc-template-list {
+  max-height: none;
+  overflow-y: visible;
+}
+.dropdown-menu {
+  z-index: 1000;
+}

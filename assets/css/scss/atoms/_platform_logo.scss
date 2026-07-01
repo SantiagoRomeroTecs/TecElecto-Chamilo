@@ -1,0 +1,14 @@
+.platform-logo {
+  a {
+    @apply flex items-center no-underline;
+  }
+
+  img, picture {
+    @apply block;
+  }
+
+  &__image {
+    @apply w-auto max-w-[10.63rem] flex-none object-contain;
+    height: var(--platform-logo-height);
+  }
+}
